@@ -220,8 +220,8 @@ importers:
         specifier: ^4.1.1
         version: 4.1.1(supports-color@8.1.1)
       all-contributors-cli:
-        specifier: ^7.0.3
-        version: 7.0.3(@types/node@24.19.2)
+        specifier: ^7.0.4
+        version: 7.0.4(@types/node@24.19.2)
       concurrently:
         specifier: ^10.0.7
         version: 10.0.7
@@ -1408,8 +1408,8 @@ packages:
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
 
-  all-contributors-cli@7.0.3:
-    resolution: {integrity: sha512-zsKuzp+F5JUjy9IThlwYyQJuwFiReo0RRIlGVU7mdZfU/ZwsQHuov8PZGFOFfenitA7+qWoItARKp4CUu5NnVw==}
+  all-contributors-cli@7.0.4:
+    resolution: {integrity: sha512-60tShb2IOQK6fRxvqTqZt1v6QfZ2FTegZR7r7EmnI/jTuBHU2ZoATwMu31MkM1jgsB8XcmcPczhAewrZkMom4A==}
     engines: {node: '>=22.22.0'}
     deprecated: This package has been renamed to @all-contributors/cli. Please replace your current usage with the new package to continue receiving updates.
     hasBin: true
@@ -3973,7 +3973,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  all-contributors-cli@7.0.3(@types/node@24.19.2):
+  all-contributors-cli@7.0.4(@types/node@24.19.2):
     dependencies:
       eta: 4.6.0
       inquirer: 14.3.1(@types/node@24.19.2)
